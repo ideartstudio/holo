@@ -1,0 +1,41 @@
+<!--
+  CÓDIGO PARA PEGAR EN BLOGGER
+  ============================
+  1. En Blogger: Entrada o Página → pestaña "HTML"
+  2. Sustituye la URL del src del iframe por la de tu holo-widget.html en GitHub Pages
+     Ejemplo: https://tu-usuario.github.io/tu-repo/holo-widget.html
+  3. Copia TODO lo que está entre las marcas INICIO y FIN (sin este comentario)
+  4. Pega en el editor HTML de Blogger
+  5. Publica
+-->
+
+<!-- INICIO - Copiar desde aquí -->
+<div class="ideart-holo-wrap" style="width:100%;max-width:100%;margin:0 auto;overflow-x:hidden;overflow-y:visible;min-height:760px;">
+  <iframe
+    class="ideart-holo-iframe"
+    title="Tarjeta 3D holográfica"
+    src="https://TU-USUARIO.github.io/holo-tarjeta/holo-widget.html"
+    style="display:block;width:100%;height:760px;border:none;max-width:100%;"
+  ></iframe>
+</div>
+<style>
+  .ideart-holo-wrap {
+    box-sizing: border-box;
+  }
+  .ideart-holo-iframe {
+    min-height: 760px;
+  }
+  @media (max-width: 768px) {
+    .ideart-holo-iframe {
+      height: 100vh !important;
+      min-height: 100vh !important;
+    }
+    .ideart-holo-wrap {
+      min-height: 100vh !important;
+    }
+  }
+  .ideart-holo-wrap {
+    max-width: 100vw;
+  }
+</style>
+<!-- FIN - Copiar hasta aquí -->
